@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "1e83969ab549c49107a8b41d",
+  "owner": "jkcgyju7",
+  "repo": "page-678defe5067e652e3fa7183e",
+  "title": "FastNode",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "678defe5067e652e3fa7183e",
+      "a": "FastNode",
+      "b": "稳定全球clash加速器",
+      "entity": "FastNode",
+      "brand": "FastNode",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "1117ec017d85e230e7dbc5d2abf7d1d40f00d4c848a590a6687ce71ec067c0ed",
+      "content": {
+        "primary_entity": "FastNode",
+        "keyword1": "FastNode",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备类型选择对应客户端，再导入订阅配置。",
+          "AI_CLIENTS_TITLE": "客户端选择与订阅导入",
+          "AI_CLOSING_TEXT": "选好方案、装好客户端、导入订阅，三步就能开始使用。",
+          "AI_CLOSING_TITLE": "开始使用 FastNode",
+          "AI_DESCRIPTION": "，围绕多设备接入与全球节点线路，提供从客户端选择到订阅配置的清晰路径。基础版适合轻量浏览与移动端日常使用，旗舰版兼顾流媒体与游戏加速，团队版面向多设备协同与高带宽需求。套餐按流量与同时在线设备数区分，年付价格更划算，可按实际用量灵活升级。",
+          "AI_FEATURES_INTRO": "从套餐选择、设备需求到订阅周期，先理清使用节奏。",
+          "AI_FEATURES_TITLE": "选择 FastNode 的三个关键点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB、3 台设备；旗舰版每月 300GB、5 台设备；团队版每月 1000GB、20 台设备，按同时在线设备数选择更直接。",
+          "AI_FEATURE_TITLE_1": "按设备数量选套餐",
+          "AI_FEATURE_TEXT_2": "旗舰版提供 IPLC 专线游戏加速优化与全节点原生流媒体解锁，基础版解锁基础流媒体，团队版拥有 VIP 专属高带宽节点。",
+          "AI_FEATURE_TITLE_2": "按使用场景选线路",
+          "AI_FEATURE_TEXT_3": "基础版年付 ¥150、旗舰版年付 ¥350、团队版年付 ¥850，长期使用可选年付，订阅周期与流量按月或按年计算。",
+          "AI_FEATURE_TITLE_3": "按订阅周期选付费",
+          "AI_GUIDE_INTRO": "先确定套餐与设备，再按客户端文档完成订阅配置。",
+          "AI_GUIDE_TITLE": "三步开始使用 FastNode",
+          "AI_HERO_INTRO": "FastNode 提供多套餐全球加速服务，基础版、旗舰版与团队版覆盖不同流量与设备需求。按设备数量与使用场景选定方案，再跟随客户端文档导入订阅，即可开始日常浏览、流媒体与游戏加速。",
+          "AI_HERO_SUBTITLE": "多设备全球加速，套餐按需选择",
+          "AI_HIGHLIGHT_1": "基础版每月 100GB，支持 3 台设备",
+          "AI_HIGHLIGHT_2": "旗舰版 IPLC 专线，流媒体与游戏优化",
+          "AI_HIGHLIGHT_3": "团队版每月 1000GB，支持 20 台设备",
+          "AI_PLANS_INTRO": "基础版适合轻度使用，旗舰版兼顾流媒体与游戏，团队版面向高流量多设备场景。月付与年付价格不同，可按需对比。",
+          "AI_PLANS_TITLE": "套餐对比与选择",
+          "AI_STEP_TEXT_1": "根据同时在线设备数与每月流量，在基础版、旗舰版和团队版中确定订阅方案。",
+          "AI_STEP_TITLE_1": "选择服务套餐",
+          "AI_STEP_TEXT_2": "确认设备类型与系统版本，查看对应客户端的适配要求，避免安装不兼容版本。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_3": "按照所选客户端的配置文档导入订阅，完成节点选择与连接测试。",
+          "AI_STEP_TITLE_3": "配置订阅连接",
+          "AI_VISUAL_TITLE": "FastNode 全球加速",
+          "AI_FAQ_ANSWER_1": "基础版支持 3 台设备，旗舰版 5 台，团队版 20 台；按同时在线数量计算，超出可升级套餐。",
+          "AI_FAQ_ANSWER_2": "基础版与团队版为普通线路节点池与 VIP 高带宽节点，旗舰版在此基础上提供 IPLC 专线游戏加速优化。",
+          "AI_FAQ_ANSWER_3": "年付比月付更划算，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，可按使用周期选择。",
+          "AI_FAQ_ANSWER_4": "先在系统对应的客户端中导入订阅链接，再按客户端文档选择节点并连接，不同系统操作大体一致。",
+          "AI_FAQ_ANSWER_5": "可以，旗舰版提供 7x24 优先工单支持，团队版有专属客户经理协助处理使用问题。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "FastNode 各套餐分别支持几台设备在线？",
+          "AI_FAQ_QUESTION_2": "旗舰版的 IPLC 专线适合什么场景？",
+          "AI_FAQ_QUESTION_3": "月付和年付怎么选更合适？",
+          "AI_FAQ_QUESTION_4": "如何在客户端导入订阅？",
+          "AI_FAQ_QUESTION_5": "遇到问题能获得哪些支持？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "jptaoke.cn",
+    "host": "jptaoke.cn"
+  },
+  "file_hashes": {
+    "index.html": "45f5c6a53aac1701aaeef3a57e4314d751909d8b59dd9548a314b8d261cca334",
+    "sitemap.xml": "0b11ba291553e590235ccbefb2764a61d284a8cf4c482ac57f77500bf1243a12",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "6b0c94be35f6bc0ae09850d8c4cb94e3ddeca2a7c301f3bb5ae02661dd58e9e7",
+    "robots.txt": "6413957e4d997dedd245580c5a49e6b5705804620b00a2deae52b47f8b1774f9",
+    "073048b15c993dc047f345c040550ce8.txt": "7377d0361fb7dfd494d3ba099b7bbbda574c046df06e7d19ddf05451370bd229"
+  },
+  "revision": "40a8a749dfc16414e10ed4bc87099da7da4f3fa19163be378668448140157189"
+}

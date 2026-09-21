@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jptaoke.cn/sitemap.xml
